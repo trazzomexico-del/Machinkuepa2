@@ -1,0 +1,137 @@
+#: locale=es
+
+## Acción
+
+### URL
+LinkBehaviour_03D4830F_0F3D_6EFB_41AD_CC4B98676649.source = http://twitter.com/loremipsum
+LinkBehaviour_13A58910_0F4B_5AE6_4194_51E609AA60D8.source = http://wa.me/5580070580
+LinkBehaviour_03D4E30F_0F3D_6EFB_41AB_B1D1B245321E.source = http://wa.me/5580070580
+LinkBehaviour_03D4F30F_0F3D_6EFB_419E_6F0787485BD3.source = http://www.facebook.com/loremipsum
+LinkBehaviour_03D4B30F_0F3D_6EFB_4167_00DBEC29750F.source = http://www.facebook.com/loremipsum
+LinkBehaviour_03D4C30F_0F3D_6EFB_4171_BFA92B9CF11F.source = http://www.twitter.com/loremipsum
+WebFrame_002DC71D_105E_49D3_4199_FC016352B1F5.url = https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d620.0627915954383!2d-99.17457506619137!3d19.295994455720123!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85ce0118bef3b7d3%3A0xceabef385b55743c!2sSal%C3%B3n%20de%20fiestas%20Machinkuepa!5e1!3m2!1ses!2smx!4v1778379816399!5m2!1ses!2smx
+WebFrame_13FD2F46_0F3B_D56D_41A5_D117DBA098CB.url = https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d620.0627915954383!2d-99.17457506619137!3d19.295994455720123!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85ce0118bef3b7d3%3A0xceabef385b55743c!2sSal%C3%B3n%20de%20fiestas%20Machinkuepa!5e1!3m2!1ses!2smx!4v1778379816399!5m2!1ses!2smx
+LinkBehaviour_0E4B8CF3_1062_7857_419B_74369A9E336F.source = https://www.instagram.com/machinkuepa1/?hl=es
+LinkBehaviour_0A84B848_104E_238E_41AB_64629B90D763.source = https://www.instagram.com/machinkuepa1/?hl=es
+
+## Hotspot
+
+### Texto
+HotspotPanoramaOverlayTextImage_1CEF7812_0F77_3AE5_418B_C7186F5E64A2.text = CJON DEL SABINO
+HotspotPanoramaOverlayTextImage_1B0484DC_0F4C_EB1D_4186_94A69195AFEC.text = COLEGIO ASUNCIÓN
+HotspotPanoramaOverlayTextImage_1C1F72AF_0F55_EF3A_4181_C3280C30F35E.text = PARROQUIA SAN  PEDRO APOSTOL
+HotspotPanoramaOverlayTextImage_1C4B4D76_0F54_D52D_419D_199279B144BD.text = PETAZOL
+HotspotPanoramaOverlayTextImage_1C2028FE_0F54_DB1D_41A3_4D955D3ABE23.text = TLALAYOTE
+
+## Media
+
+### Audio
+audiores_2946EEDE_0F4C_F71D_41AB_2627069613E0.mp3Url = media/audio_263B1FC5_0F4C_D56F_4196_0782B3E05B59_es.mp3
+
+### Imágen
+imlevel_18B24B01_0FDB_5EE7_419E_2C46579C6046.url = media/panorama_03D2CF78_0F3B_D526_4194_F98B9094E70E_HS_aabj6uev_es.webp
+imlevel_1A439BAD_0FDB_5D3E_4190_FE633C9C4F18.url = media/panorama_03D2CF78_0F3B_D526_4194_F98B9094E70E_HS_eb5c5ztv_es.webp
+imlevel_1A445BE7_0FDB_5D2B_419F_5BEB438D0DB8.url = media/panorama_03D2CF78_0F3B_D526_4194_F98B9094E70E_HS_gw4tcnol_es.webp
+imlevel_1A4A2B6E_0FDB_5D3A_41A5_ED1D1EE42F7B.url = media/panorama_03D2CF78_0F3B_D526_4194_F98B9094E70E_HS_ngf1vlvm_es.webp
+imlevel_19D71930_0FDD_7D26_417B_7AC082EA452C.url = media/panorama_03D2CF78_0F3B_D526_4194_F98B9094E70E_HS_vptqdlj4_es.webp
+
+### Subtítulos de Audio
+
+### Subtítulos de Video
+
+### Título
+album_119090D2_0F54_EB65_4195_D08A3386613C_1.label = 475462697_1156229286125727_6978884160233393773_n
+album_00127868_1046_E38E_41AD_79CE6C8CEE63_0.label = 475462697_1156229286125727_6978884160233393773_n
+album_119090D2_0F54_EB65_4195_D08A3386613C_2.label = 475824575_1156236496125006_4018374720918534975_n
+album_00127868_1046_E38E_41AD_79CE6C8CEE63_1.label = 475824575_1156236496125006_4018374720918534975_n
+album_119090D2_0F54_EB65_4195_D08A3386613C_3.label = 480121917_1168391194909536_1916058722911683340_n
+album_00127868_1046_E38E_41AD_79CE6C8CEE63_2.label = 480121917_1168391194909536_1916058722911683340_n
+album_119090D2_0F54_EB65_4195_D08A3386613C_4.label = 480276380_1169545681460754_1677078239242262876_n
+album_00127868_1046_E38E_41AD_79CE6C8CEE63_3.label = 480276380_1169545681460754_1677078239242262876_n
+album_00127868_1046_E38E_41AD_79CE6C8CEE63_4.label = 480431436_1171197257962263_8578906972547285633_n
+album_119090D2_0F54_EB65_4195_D08A3386613C_5.label = 480431436_1171197257962263_8578906972547285633_n
+album_119090D2_0F54_EB65_4195_D08A3386613C_6.label = 480466655_1171793401235982_7589897239756906425_n
+album_00127868_1046_E38E_41AD_79CE6C8CEE63_5.label = 480466655_1171793401235982_7589897239756906425_n
+album_00127868_1046_E38E_41AD_79CE6C8CEE63_6.label = 480509181_1172807797801209_6007230775066827868_n
+album_119090D2_0F54_EB65_4195_D08A3386613C_7.label = 480509181_1172807797801209_6007230775066827868_n
+album_119090D2_0F54_EB65_4195_D08A3386613C_8.label = 480520113_1169535744795081_7455343288715091985_n
+album_00127868_1046_E38E_41AD_79CE6C8CEE63_7.label = 480520113_1169535744795081_7455343288715091985_n
+album_119090D2_0F54_EB65_4195_D08A3386613C_10.label = 480694643_1171773694571286_2170489432836126050_n
+album_00127868_1046_E38E_41AD_79CE6C8CEE63_8.label = 480694643_1171773694571286_2170489432836126050_n
+album_119090D2_0F54_EB65_4195_D08A3386613C_11.label = 480746289_1171183877963601_2103791603841320549_n
+album_00127868_1046_E38E_41AD_79CE6C8CEE63_9.label = 480746289_1171183877963601_2103791603841320549_n
+album_119090D2_0F54_EB65_4195_D08A3386613C_13.label = 480772269_1170382454710410_9142659167844891231_n
+album_00127868_1046_E38E_41AD_79CE6C8CEE63_10.label = 480772269_1170382454710410_9142659167844891231_n
+album_119090D2_0F54_EB65_4195_D08A3386613C_14.label = 480841687_1171184711296851_1726943427774653017_n
+album_00127868_1046_E38E_41AD_79CE6C8CEE63_11.label = 480841687_1171184711296851_1726943427774653017_n
+album_00127868_1046_E38E_41AD_79CE6C8CEE63_12.label = 480861501_1168956621519660_3871599903972160005_n
+album_119090D2_0F54_EB65_4195_D08A3386613C_15.label = 480861501_1168956621519660_3871599903972160005_n
+album_00127868_1046_E38E_41AD_79CE6C8CEE63_13.label = 480902637_1172795854469070_6629877814952780110_n
+album_119090D2_0F54_EB65_4195_D08A3386613C_16.label = 480902637_1172795854469070_6629877814952780110_n
+album_00127868_1046_E38E_41AD_79CE6C8CEE63_14.label = 481081681_1182180550197267_3806772198552954308_n
+album_119090D2_0F54_EB65_4195_D08A3386613C_17.label = 481081681_1182180550197267_3806772198552954308_n
+album_00127868_1046_E38E_41AD_79CE6C8CEE63_15.label = 481169641_1171793227902666_5244376169556960052_n
+album_119090D2_0F54_EB65_4195_D08A3386613C_18.label = 481169641_1171793227902666_5244376169556960052_n
+album_00127868_1046_E38E_41AD_79CE6C8CEE63_16.label = 481315198_1180108150404507_9210643243188565152_n
+album_119090D2_0F54_EB65_4195_D08A3386613C_19.label = 481315198_1180108150404507_9210643243188565152_n
+album_119090D2_0F54_EB65_4195_D08A3386613C_20.label = 482197227_1181117313636924_7048031785368465807_n
+album_00127868_1046_E38E_41AD_79CE6C8CEE63_17.label = 482197227_1181117313636924_7048031785368465807_n
+album_119090D2_0F54_EB65_4195_D08A3386613C_21.label = 483823381_1185371339878188_3775614360640808039_n
+album_00127868_1046_E38E_41AD_79CE6C8CEE63_18.label = 483823381_1185371339878188_3775614360640808039_n
+album_119090D2_0F54_EB65_4195_D08A3386613C_22.label = 484585176_1187396096342379_4817580042221129787_n
+album_00127868_1046_E38E_41AD_79CE6C8CEE63_19.label = 484585176_1187396096342379_4817580042221129787_n
+panorama_01081DD8_0F55_3565_41AB_CAEBDDC335FD.label = Comenzales
+album_119090D2_0F54_EB65_4195_D08A3386613C.label = Fotografías
+video_556FBCF8_10DB_5B25_4195_FE0F1665AB39.label = Partiendo pastel
+video_547ADFDC_1135_D51E_41AC_B7327334FC6D.label = Rompiendo piñata
+panorama_045A6A1D_0F3B_FF1F_419C_8BE6E0050C17.label = Vista interior aerea
+panorama_00CAC59C_0F55_351D_41AC_F3F259CEF1E8.label = Zona infantil
+panorama_03D2CF78_0F3B_D526_4194_F98B9094E70E.label = Áerea exterior
+album_00127868_1046_E38E_41AD_79CE6C8CEE63.label = Álbum de Fotos 475462697_1156229286125727_6978884160233393773_n
+panorama_01090599_0F54_D5E7_41A4_AB4045F83DB4.label = Área baños
+
+### Video
+videolevel_549A9133_1135_2D2B_4181_0CC3012AF98D.url = media/video_547ADFDC_1135_D51E_41AC_B7327334FC6D_es.mp4
+videolevel_549A9133_1135_2D2B_4181_0CC3012AF98D.posterURL = media/video_547ADFDC_1135_D51E_41AC_B7327334FC6D_poster_es.jpg
+videolevel_5154B51F_10DB_351B_41A1_007946E01A3B.url = media/video_556FBCF8_10DB_5B25_4195_FE0F1665AB39_es.mp4
+videolevel_5154B51F_10DB_351B_41A1_007946E01A3B.posterURL = media/video_556FBCF8_10DB_5B25_4195_FE0F1665AB39_poster_es.jpg
+
+## Skin
+
+### Botón
+Button_748008CC_648F_B8AA_41C2_97E5C5DE0CD2.label = Fotografias
+Button_748008CC_648F_B8AA_41C2_97E5C5DE0CD2_mobile.label = Fotografias
+Button_7DE3659A_6911_E2E0_41C3_93316288CBE4.label = RESERVACIONES
+Button_727E644B_7DD2_675A_41A5_E1B24D4186E2.label = Reservaciones
+Button_6B3517BB_64A6_3EE4_41D7_49868CE9F7A9.label = Reservaciones
+Button_6B3517BB_64A6_3EE4_41D7_49868CE9F7A9_mobile.label = Reservaciones
+Button_6B3DCC00_647A_DF9A_41D5_DC120403F72A.label = Tour 360º 
+Button_6B3DCC00_647A_DF9A_41D5_DC120403F72A_mobile.label = Tour 360º 
+Button_750C11A1_648F_A89A_41C9_2E58278A81A6_mobile.label = Ubicación
+Button_750C11A1_648F_A89A_41C9_2E58278A81A6.label = Ubicación
+
+### Imágen
+Image_0A218F8C_1041_DC86_419E_16F770BA8D65.url = skin/Image_0A218F8C_1041_DC86_419E_16F770BA8D65_es.jpeg
+Image_0AF631EB_1042_6482_41A1_59AD48D16507.url = skin/Image_0AF631EB_1042_6482_41A1_59AD48D16507_es.jpeg
+Image_23367A31_0F5C_FF27_4169_3EBBEEBD010C.url = skin/Image_23367A31_0F5C_FF27_4169_3EBBEEBD010C_es.png
+Image_2A24A4EA_0F7B_2B25_41AB_BCA1A85F2C63.url = skin/Image_2A24A4EA_0F7B_2B25_41AB_BCA1A85F2C63_es.png
+Image_3FE475A5_0F37_D52E_41A1_C5219DC09A16.url = skin/Image_3FE475A5_0F37_D52E_41A1_C5219DC09A16_es.jpg
+Image_6924E557_649A_33AC_41BA_A1E22386BC22.url = skin/Image_6924E557_649A_33AC_41BA_A1E22386BC22_es.png
+Image_6924E557_649A_33AC_41BA_A1E22386BC22_mobile.url = skin/Image_6924E557_649A_33AC_41BA_A1E22386BC22_mobile_es.png
+Image_727DA44B_7DD2_675A_4187_461ECAA80913.url = skin/Image_727DA44B_7DD2_675A_4187_461ECAA80913_es.jpeg
+
+### Texto Multilínea
+HTMLText_3FE475A5_0F37_D52E_41AF_0F08D4A067E1.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:center;font-size:27px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#333333;font-size:27px;font-family:'Exo';"><B><I>Reservaciones</I></B></SPAN><SPAN STYLE="font-size:27px;font-family:'Exo';"><B><I> </I></B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:22px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:53.96px;font-family:Arial, Helvetica, sans-serif;"/></p><p STYLE="margin:0; line-height:22px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:53.96px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:center;font-size:21px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#990066;font-size:21px;font-family:'Exo';"><B><I>Tel: 55 8007 0580</I></B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:21px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:53.96px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:center;font-size:21px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#990066;font-size:21px;font-family:'Exo';"><B><I>Síguenos: </I></B></SPAN></SPAN></DIV><DIV STYLE="text-align:center;font-size:21px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#990066;font-size:21px;font-family:'Exo';"><B><I>machinkuepa1</I></B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:14px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><p STYLE="margin:0; line-height:14px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><p STYLE="margin:0; line-height:14px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p></div>
+HTMLText_3FE425A5_0F37_D52E_419E_5A3F84CA3672.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:70px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#990099;font-size:70px;font-family:'Bebas Neue Bold';">___</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:34px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p></div>
+HTMLText_727E544B_7DD2_675A_41D7_B13EDAF14E19.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:8.333333333333334vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#333333;font-size:8.33vmin;font-family:'Exo';"><B><I>Reservaciones </I></B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:10.130000000000006vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:10.13vmin;font-family:'Exo';"><B><I> </I></B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:5.420000000000002vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#990099;font-size:5.42vmin;font-family:'Exo';"><B><I>Tels: 55 8007 0580</I></B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:5.42vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:14.99vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:5.420000000000002vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#990099;font-size:5.42vmin;font-family:'Exo';"><B><I>Síguenos: machinkuepa1</I></B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:5.42vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:14.99vmin;font-family:Arial, Helvetica, sans-serif;"/></p><p STYLE="margin:0; line-height:3.63vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:14.99vmin;font-family:Arial, Helvetica, sans-serif;"/></p><p STYLE="margin:0; line-height:3.98vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:14.99vmin;font-family:Arial, Helvetica, sans-serif;"/></p><p STYLE="margin:0; line-height:6.15vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:14.99vmin;font-family:Arial, Helvetica, sans-serif;"/></p></div>
+HTMLText_1F99230C_105F_C9B1_4198_81E399D44F75.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:6.9444444444444455vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#333333;font-size:6.94vmin;font-family:'Exo';"><B><I>Ubicación Salón de Fiestas</I></B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:6.9444444444444455vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#00aa01;font-size:6.94vmin;font-family:'Exo';"><B><I>M</I></B></SPAN><SPAN STYLE="color:#fee193;font-size:6.94vmin;font-family:'Exo';"><B><I>a</I></B></SPAN><SPAN STYLE="color:#feb68d;font-size:6.94vmin;font-family:'Exo';"><B><I>c</I></B></SPAN><SPAN STYLE="color:#fe7994;font-size:6.94vmin;font-family:'Exo';"><B><I>h</I></B></SPAN><SPAN STYLE="color:#00b7b0;font-size:6.94vmin;font-family:'Exo';"><B><I>i</I></B></SPAN><SPAN STYLE="color:#fead01;font-size:6.94vmin;font-family:'Exo';"><B><I>n</I></B></SPAN><SPAN STYLE="color:#713051;font-size:6.94vmin;font-family:'Exo';"><B><I>k</I></B></SPAN><SPAN STYLE="color:#71a101;font-size:6.94vmin;font-family:'Exo';"><B><I>u</I></B></SPAN><SPAN STYLE="color:#f9df9f;font-size:6.94vmin;font-family:'Exo';"><B><I>e</I></B></SPAN><SPAN STYLE="color:#fe5501;font-size:6.94vmin;font-family:'Exo';"><B><I>p</I></B></SPAN><SPAN STYLE="color:#f268a2;font-size:6.94vmin;font-family:'Exo';"><B><I>a</I></B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:2.63vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:16.86vmin;font-family:Arial, Helvetica, sans-serif;"/></p><p STYLE="margin:0; line-height:4.89vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:16.86vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:4.889722222222221vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#333333;font-size:4.89vmin;font-family:'Exo';"><B>Tlalayote 49, San Pedro Apostol, Tlalpan, 14070 Ciudad de México, CDMX</B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:5.42vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:14.99vmin;font-family:Arial, Helvetica, sans-serif;"/></p><p STYLE="margin:0; line-height:3.63vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:14.99vmin;font-family:Arial, Helvetica, sans-serif;"/></p><p STYLE="margin:0; line-height:3.98vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:14.99vmin;font-family:Arial, Helvetica, sans-serif;"/></p><p STYLE="margin:0; line-height:6.15vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:14.99vmin;font-family:Arial, Helvetica, sans-serif;"/></p></div>
+HTMLText_7DE3759A_6911_E2E0_41A7_C2659986BA1F.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:2.059308072487644vw;"><SPAN STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#333333;font-size:2.06vw;font-family:'Exo';"><B><I>Ubicación Salón de Fiestas</I></B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:2.9vw;"><BR STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-size:5vw;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:2.059308072487644vw;"><SPAN STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#00aa01;font-size:2.06vw;font-family:'Exo';"><B><I>M</I></B></SPAN><SPAN STYLE="color:#fee193;font-size:2.06vw;font-family:'Exo';"><B><I>a</I></B></SPAN><SPAN STYLE="color:#feb68d;font-size:2.06vw;font-family:'Exo';"><B><I>c</I></B></SPAN><SPAN STYLE="color:#fe7994;font-size:2.06vw;font-family:'Exo';"><B><I>h</I></B></SPAN><SPAN STYLE="color:#00b7b0;font-size:2.06vw;font-family:'Exo';"><B><I>i</I></B></SPAN><SPAN STYLE="color:#fead01;font-size:2.06vw;font-family:'Exo';"><B><I>n</I></B></SPAN><SPAN STYLE="color:#713051;font-size:2.06vw;font-family:'Exo';"><B><I>k</I></B></SPAN><SPAN STYLE="color:#71a101;font-size:2.06vw;font-family:'Exo';"><B><I>u</I></B></SPAN><SPAN STYLE="color:#f9df9f;font-size:2.06vw;font-family:'Exo';"><B><I>e</I></B></SPAN><SPAN STYLE="color:#fe5501;font-size:2.06vw;font-family:'Exo';"><B><I>p</I></B></SPAN><SPAN STYLE="color:#f268a2;font-size:2.06vw;font-family:'Exo';"><B><I>a</I></B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:0.78vw;"><BR STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-size:5vw;font-family:Arial, Helvetica, sans-serif;"/></p><p STYLE="margin:0; line-height:1.45vw;"><BR STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-size:5vw;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:1.4499999999999993vw;"><SPAN STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#333333;font-size:1.45vw;font-family:'Exo';"><B>Tlalayote 49, San Pedro Apostol, Tlalpan, 14070 Ciudad de México, CDMX</B></SPAN></SPAN></DIV></div>
+HTMLText_6BDD8039_64A6_31E4_41D7_D3C38C6C69F2.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-shadow:0px 0px 10px rgba(0,0,0,0.6);text-align:left;font-size:6.56vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:'Segoe UI';"><SPAN STYLE="color:#ffffff;font-size:6.56vmin;font-family:'Exo';"><B><I>Salón de fiestas</I></B></SPAN></SPAN></DIV><DIV STYLE="text-shadow:0px 0px 10px rgba(0,0,0,0.6);text-align:left;font-size:4.809999999999999vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:'Segoe UI';"><SPAN STYLE="color:#00aa01;font-size:4.81vmin;font-family:'Exo';"><B><I>M</I></B></SPAN><SPAN STYLE="color:#fee193;font-size:4.81vmin;font-family:'Exo';"><B><I>a</I></B></SPAN><SPAN STYLE="color:#feb68d;font-size:4.81vmin;font-family:'Exo';"><B><I>c</I></B></SPAN><SPAN STYLE="color:#fe7994;font-size:4.81vmin;font-family:'Exo';"><B><I>h</I></B></SPAN><SPAN STYLE="color:#00b7b0;font-size:4.81vmin;font-family:'Exo';"><B><I>i</I></B></SPAN><SPAN STYLE="color:#fead01;font-size:4.81vmin;font-family:'Exo';"><B><I>n</I></B></SPAN><SPAN STYLE="color:#713051;font-size:4.81vmin;font-family:'Exo';"><B><I>k</I></B></SPAN><SPAN STYLE="color:#71a101;font-size:4.81vmin;font-family:'Exo';"><B><I>u</I></B></SPAN><SPAN STYLE="color:#f9df9f;font-size:4.81vmin;font-family:'Exo';"><B><I>e</I></B></SPAN><SPAN STYLE="color:#fe5501;font-size:4.81vmin;font-family:'Exo';"><B><I>p</I></B></SPAN><SPAN STYLE="color:#f268a2;font-size:4.81vmin;font-family:'Exo';"><B><I>a</I></B></SPAN></SPAN></DIV></div>
+HTMLText_6BDD8039_64A6_31E4_41D7_D3C38C6C69F2_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-shadow:0px 0px 6px rgba(0,0,0,0.63);text-align:left;font-size:25.99px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:'Segoe UI';"><SPAN STYLE="color:#ffffff;font-size:25.99px;font-family:'Exo';"><B><I>Salón de fiestas</I></B></SPAN></SPAN></DIV><DIV STYLE="text-shadow:0px 0px 6px rgba(0,0,0,0.63);text-align:left;font-size:19px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:'Segoe UI';"><SPAN STYLE="color:#00aa01;font-size:19px;font-family:'Exo';"><B><I>M</I></B></SPAN><SPAN STYLE="color:#fee193;font-size:19px;font-family:'Exo';"><B><I>a</I></B></SPAN><SPAN STYLE="color:#feb68d;font-size:19px;font-family:'Exo';"><B><I>c</I></B></SPAN><SPAN STYLE="color:#fe7994;font-size:19px;font-family:'Exo';"><B><I>h</I></B></SPAN><SPAN STYLE="color:#00b7b0;font-size:19px;font-family:'Exo';"><B><I>i</I></B></SPAN><SPAN STYLE="color:#fead01;font-size:19px;font-family:'Exo';"><B><I>n</I></B></SPAN><SPAN STYLE="color:#713051;font-size:19px;font-family:'Exo';"><B><I>k</I></B></SPAN><SPAN STYLE="color:#71a101;font-size:19px;font-family:'Exo';"><B><I>u</I></B></SPAN><SPAN STYLE="color:#f9df9f;font-size:19px;font-family:'Exo';"><B><I>e</I></B></SPAN><SPAN STYLE="color:#fe5501;font-size:19px;font-family:'Exo';"><B><I>p</I></B></SPAN><SPAN STYLE="color:#f268a2;font-size:19px;font-family:'Exo';"><B><I>a</I></B></SPAN></SPAN></DIV></div>
+
+## Tour
+
+### Descripción
+
+### Título
+tour.name = Machinkuepa
